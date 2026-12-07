@@ -1,0 +1,14 @@
+[
+  {
+    "model": "Golf",
+    "brandId": 1
+  },
+  {
+    "model": "Yaris",
+    "brandId": 2
+  },
+  {
+    "model": "Megane",
+    "brandId": 3
+  }
+]

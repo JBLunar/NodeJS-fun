@@ -9,7 +9,9 @@
     "start": "node dist/index.js",
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "npx prisma studio --url \"file://./dev.db\"",
-    "prisma:generate": "prisma generate"
+    "prisma:generate": "prisma generate",
+    "seed": "prisma db seed",
+    "reset": "prisma migrate reset"
   },
   "repository": {
     "type": "module",
